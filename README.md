@@ -22,3 +22,16 @@ Pages can take ~10 minutes to refresh after a push. Anyone can read these files;
 URL: https://kurorobro.github.io/appsettings/vibecap/appsetting.json
 
 Same behavior as TennisVibe. Keep it `true` while the app is in App Review, so the reviewer can see the subscription.
+
+## gonscreen/appsetting.json
+
+| Key | Default | Meaning |
+|-----|---------|---------|
+| `macModeEnabled` | `true` | `false` hides Mac mode (its tab, desktop window and settings). |
+
+URL: https://kurorobro.github.io/appsettings/gonscreen/appsetting.json
+
+Every GonScreen build reads this. Mac mode shows unless the file says `false`. Keep it
+`true` while the app is in App Review, so the reviewer sees the feature: switching on
+after review something that was hidden during it breaks App Store guideline 2.3.1.
+Same behavior as the others otherwise.
