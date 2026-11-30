@@ -1,3 +1,4 @@
 {
-  "macModeEnabled": true
+  "macModeEnabled": false,
+  "macModeEnabledFromVersion": "1.1"
 }
